@@ -5,7 +5,7 @@
 * Semantic HTML day
 
 ##### Harvey Responses
-* 
+* lana - my reponse: https://lanadavydov.github.io/something.html
 
 ##### Assignment for Tuesday
 * Reading:  
