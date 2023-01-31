@@ -4,6 +4,9 @@
 ##### Thursday February 2
 * Semantic HTML day
 
+##### Harvey Responses
+* 
+
 ##### Assignment for Tuesday
 * Reading:  
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
