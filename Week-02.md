@@ -6,6 +6,7 @@
 
 ##### Harvey Responses
 * lana - my reponse: https://lanadavydov.github.io/something.html
+* rebecca stealing lana's work - [my response](https://lanadavydov.github.io/something.html)
 
 ##### Assignment for Tuesday
 * Reading:  
