@@ -1,5 +1,4 @@
 ##### Tuesday January 31
-* Discuss Bush reading + response sites
 * Git, Github + Github pages
 
 ##### Thursday February 2
