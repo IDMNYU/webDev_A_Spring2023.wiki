@@ -7,7 +7,7 @@
 ##### Harvey Responses
 * lana - [my reponse](https://lanadavydov.github.io/something.html)
 * rebecca's acutal work - [code + site](https://twitter.com/rebeccaleopold/status/1620150051204116480/photo/2)
-* camillah - [my response](https://camillah44.github.io/week01/response-to-Aureia-Harvey.html)
+* camillah - [harvey response](https://camillah44.github.io/week01/response-to-Aureia-Harvey.html)
 * kimmy - [Week 1 Response](https://kimberly-su.github.io/index%20copy.html)
 * Daniel Zeng - [Week 1 Response](https://silverlogics.github.io/DM2193/Week%201/)
 * Peter Onuzulike - [Harvey Response](https://peteronuz.github.io/)
@@ -15,6 +15,7 @@
 * Augustin - [Harvey Response, it's at the bottom](https://augustinlanglet.github.io/week01/epic_site.html)
 * Sohini - [Harvey Response](https://soh2606.github.io/Week%201/index.html)
 * Siya - [Harvey Response](https://siyasachdeva.github.io/)
+* Rehma - [Harvey Response](https://rehma-6666.github.io/)
 ##### Assignment for Tuesday
 * Reading:  
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
