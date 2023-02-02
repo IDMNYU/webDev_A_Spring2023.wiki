@@ -13,6 +13,7 @@
 * Peter Onuzulike - [Harvey Response](https://peteronuz.github.io/)
 * Matt Toups - [Harvey Response](https://machewtops.github.io/week01/index.html)
 * Augustin - [Harvey Response, it's at the bottom](https://augustinlanglet.github.io/week01/epic_site.html)
+* Sohini - [Harvey Response](https://soh2606.github.io/Week%201/index.html)
 ##### Assignment for Tuesday
 * Reading:  
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
