@@ -15,7 +15,7 @@
 * Augustin - [Harvey Response, it's at the bottom](https://augustinlanglet.github.io/week01/epic_site.html)
 * Sohini - [Harvey Response](https://soh2606.github.io/Week%201/index.html)
 * Siya - [Harvey Response](https://siyasachdeva.github.io/)
-* Angelique - [Reading Response for As We May Think] (https://github.com/angeliquere/angeliquere.github.io/)
+* Angelique - [Reading Response for As We May Think](https://github.com/angeliquere/angeliquere.github.io/)
 * Rehma - [Harvey Response](https://rehma-6666.github.io/)
 ##### Assignment for Tuesday
 * Reading:  
