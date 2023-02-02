@@ -9,6 +9,7 @@
 * rebecca's acutal work - [code + site](https://twitter.com/rebeccaleopold/status/1620150051204116480/photo/2)
 * camillah's response: https://camillah44.github.io/week01/response-to-Aureia-Harvey.html
 * kimmy - [some cool title](https://kimberly-su.github.io/week01/something.html)
+* Daniel Zeng - [Week 1 Response](https://silverlogics.github.io/DM2193/Week%201/)
 ##### Assignment for Tuesday
 * Reading:  
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
