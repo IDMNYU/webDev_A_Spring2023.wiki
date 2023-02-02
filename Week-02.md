@@ -16,6 +16,7 @@
 * Sohini - [Harvey Response](https://soh2606.github.io/Week%201/index.html)
 * Siya - [Harvey Response](https://siyasachdeva.github.io/)
 * Rehma - [Harvey Response](https://rehma-6666.github.io/)
+*Angelique- [Reading Response for As We May Think] (https://github.com/angeliquere/angeliquere.github.io/)
 ##### Assignment for Tuesday
 * Reading:  
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
