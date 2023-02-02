@@ -8,7 +8,7 @@
 * lana - [my reponse](https://lanadavydov.github.io/something.html)
 * rebecca's acutal work - [code + site](https://twitter.com/rebeccaleopold/status/1620150051204116480/photo/2)
 * camillah - [my response](https://camillah44.github.io/week01/response-to-Aureia-Harvey.html)
-* kimmy - [some cool title](https://kimberly-su.github.io/week01/something.html)
+* kimmy - [Week 1 Response](https://kimberly-su.github.io/index%20copy.html)
 * Daniel Zeng - [Week 1 Response](https://silverlogics.github.io/DM2193/Week%201/)
 * Peter Onuzulike - [Harvey Response](https://peteronuz.github.io/)
 * Matt Toups - [Harvey Response](https://machewtops.github.io/week01/index.html)
