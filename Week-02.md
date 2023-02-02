@@ -5,7 +5,7 @@
 * Semantic HTML day
 
 ##### Harvey Responses
-* lana - my reponse: https://lanadavydov.github.io/something.html
+* lana - [my reponse](https://lanadavydov.github.io/something.html)
 * rebecca's acutal work - [code + site](https://twitter.com/rebeccaleopold/status/1620150051204116480/photo/2)
 * camillah's response: https://camillah44.github.io/week01/response-to-Aureia-Harvey.html
 * kimmy - [some cool title](https://kimberly-su.github.io/week01/something.html)
