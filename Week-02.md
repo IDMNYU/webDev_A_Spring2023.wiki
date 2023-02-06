@@ -16,7 +16,7 @@
 * Sohini - [Harvey Response](https://soh2606.github.io/Week%201/index.html)
 * Siya - [Harvey Response](https://siyasachdeva.github.io/)
 * Angelique - [Reading Response for As We May Think](https://github.com/angeliquere/angeliquere.github.io/)
-* Rehma - [Harvey Response](https://rehma-6666.github.io/)
+* Rehma - [Harvey Response](https://github.com/Rehma-6666/Rehma-6666.github.io/blob/main/Project%202.html)
 * Devynne - [Harvey Response](https://dcb9250.github.io/DevFirstSite.html)
 ##### Assignment for Tuesday
 * Reading:  
