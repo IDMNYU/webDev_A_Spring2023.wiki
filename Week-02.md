@@ -17,6 +17,7 @@
 * Siya - [Harvey Response](https://siyasachdeva.github.io/)
 * Angelique - [Reading Response for As We May Think](https://github.com/angeliquere/angeliquere.github.io/)
 * Rehma - [Harvey Response](https://rehma-6666.github.io/)
+* Devynne - [Harvey Response](https://dcb9250.github.io/DevFirstSite.html)
 ##### Assignment for Tuesday
 * Reading:  
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
