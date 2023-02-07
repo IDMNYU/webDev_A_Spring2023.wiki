@@ -31,3 +31,4 @@
 * Peter - [Bush Response](https://peteronuz.github.io/)
 * Kimmy - [Bush Response] (https://kimberly-su.github.io/week01/index.html)
 * Matt - [Bush Response](https://machewtops.github.io/week02/)
+* Angelique - [Reading Response for As We May Think](https://github.com/angeliquere/angeliquere.github.io/)
