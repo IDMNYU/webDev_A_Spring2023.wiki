@@ -34,3 +34,4 @@
 * Angelique - [Reading Response for As We May Think](https://angeliquere.github.io/)
 * Camillah - [Bush response](https://camillah44.github.io/week02/index.html)
 * Augustin - [Bush Response](https://augustinlanglet.github.io/week02/2ndEpicSite.html)
+* Daniel Zeng - [Week 2](https://silverlogics.github.io/DM2193/Week%202/)
