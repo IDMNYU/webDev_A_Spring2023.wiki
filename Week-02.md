@@ -38,3 +38,4 @@
 * Daniel Zeng - [Week 2](https://silverlogics.github.io/DM2193/Week%202/)
 * Taisei - [my response](https://twitter.com/taikurachi/status/1622975803217829888/photo/1)
 * Siya - [Bush Response](https://siyasachdeva.github.io/week%2002/)
+* Zekai - [Bush Response](https://kevinch3n.github.io/)
