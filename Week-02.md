@@ -28,4 +28,4 @@
 * [student 1](link)
 * lana - [my reponse](https://lanadavydov.github.io/hw2.html)
 * Rehma - [Bush Response]([Assignment2.html](https://github.com/Rehma-6666/Rehma-6666.github.io/blob/main/Assignment2.html])(https://github.com/Rehma-6666/Rehma-6666.github.io/blob/main/Assignment2.html)
-* Peter - [Bush Response](https://github.com/peteronuz/peteronuz.github.io.git)
+* Peter - [Bush Response](https://peteronuz.github.io/)
