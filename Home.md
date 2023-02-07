@@ -14,7 +14,7 @@ Welcome to the webDev_A_Spring2023 wiki!
 * Sohini
 * Angelique
 * Siya
-* Rehma
+* Rehma - [rehma's world](https://rehma-6666.github.io/)
 * Kimberly
 * Matt
 * Daniel
