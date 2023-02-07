@@ -8,7 +8,7 @@
 * Intro to Ways of Seeing
 * more ways of seeing
 
-##### Assignment for Tuesday
+##### Assignment 3 - for Tuesday
 * Reading:
 About 1 hour and 45 minutes. Be prepared to make a website response to the "reading" for Tuesday's class.
   * episode 1: https://www.youtube.com/watch?v=0pDE4VX_9Kk
