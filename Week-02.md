@@ -26,3 +26,4 @@
 
 #### Bush responses:
 * [student 1](link)
+* lana - [my reponse](https://lanadavydov.github.io/hw2.html)
