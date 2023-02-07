@@ -17,4 +17,4 @@ Welcome to the webDev_A_Spring2023 wiki!
 * Rehma - [rehma's world](https://rehma-6666.github.io/)
 * Kimberly
 * Matt
-* Daniel
+* Daniel - (https://silverlogics.github.io/DM2193/)
