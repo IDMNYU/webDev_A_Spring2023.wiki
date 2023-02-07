@@ -3,7 +3,7 @@ Welcome to the webDev_A_Spring2023 wiki!
 * Lily
 * Kaia
 * Devynne
-* Zekai
+* Zekai - [My Area](https://kevinch3n.github.io/)
 * Lana
 * Tong
 * Simran
