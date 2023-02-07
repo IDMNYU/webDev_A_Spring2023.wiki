@@ -14,7 +14,7 @@
 * Matt Toups - [Harvey Response](https://machewtops.github.io/week01/index.html)
 * Augustin - [Harvey Response, it's at the bottom](https://augustinlanglet.github.io/week01/epic_site.html)
 * Sohini - [Harvey Response](https://soh2606.github.io/Week%201/index.html)
-* Siya - [Harvey Response](https://siyasachdeva.github.io/week%2002/)
+* Siya - [[Harvey Response](https://siyasachdeva.github.io/week01/)
 * Angelique - [Reading Response for As We May Think](angeliquere.github.io/)
 * Rehma - [Harvey Response](https://github.com/Rehma-6666/Rehma-6666.github.io/blob/e28d344e5f0a5f7dd4a62c88f5a07f1cb2c89307/Project%202.html)
 * Devynne - [Harvey Response](https://dcb9250.github.io/DevFirstSite.html)
