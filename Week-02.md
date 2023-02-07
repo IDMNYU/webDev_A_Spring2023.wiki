@@ -33,3 +33,4 @@
 * Matt - [Bush Response](https://machewtops.github.io/week02/)
 * Angelique - [Reading Response for As We May Think](https://github.com/angeliquere/angeliquere.github.io/)
 * Camillah - [Bush response](https://camillah44.github.io/week02/index.html)
+* Augustin - [Bush Response](https://augustinlanglet.github.io/week02/2ndEpicSite.html)
