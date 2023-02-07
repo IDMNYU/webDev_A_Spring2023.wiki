@@ -39,3 +39,4 @@
 * Taisei - [my response](https://twitter.com/taikurachi/status/1622975803217829888/photo/1)
 * Siya - [Bush Response](https://siyasachdeva.github.io/week%2002/)
 * Zekai - [Bush Response](https://kevinch3n.github.io/)
+* Lily - [Response to "As We May Think"](file:///Users/lily/Documents/Response%20to%20%22As%20We%20May%20Think%22/index.html)
