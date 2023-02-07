@@ -40,3 +40,4 @@
 * Siya - [Bush Response](https://siyasachdeva.github.io/week%2002/)
 * Zekai - [Bush Response](https://kevinch3n.github.io/)
 * Lily - [Response to "As We May Think"](https://lilyhsinhai.github.io/lilyhsinhai-github.io/aswemaythink/)
+* Tong - [Bush Response](https://github.com/NicholasFu/NicholasFu.Github.io/blob/main/week02/reading2.html)
