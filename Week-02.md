@@ -19,6 +19,7 @@
 * Rehma - [Harvey Response](https://github.com/Rehma-6666/Rehma-6666.github.io/blob/e28d344e5f0a5f7dd4a62c88f5a07f1cb2c89307/Project%202.html)
 * Devynne - [Harvey Response](https://dcb9250.github.io/DevFirstSite.html)
 * Taisei - [Harvey Response](https://twitter.com/taikurachi/status/1622963251830030337/photo/1)
+* Simran - [Harvey Response](https://smg8249.github.io/Harvey-Response-/test.html)
 ##### Assignment for Tuesday
 * Reading:  
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
