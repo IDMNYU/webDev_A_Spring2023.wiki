@@ -14,7 +14,7 @@ Welcome to the webDev_A_Spring2023 wiki!
 * Augustin
 * Peter
 * Sohini
-* Angelique
+* Angelique / angeliquere- [angelique's site :)] (http://angeliquere.github.io)
 * Siya
 * Rehma - [rehma's world](https://rehma-6666.github.io/)
 * Kimberly
