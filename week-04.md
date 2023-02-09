@@ -1,4 +1,4 @@
-#### Tuesday Feb 14
+#### Tuesday Feb 14 💔💚💙
 * Discuss Ways of Seeing Response sites
 * CSS Positioning
 
