@@ -10,7 +10,7 @@ Welcome to the webDev_A_Spring2023 wiki!
 * Tong - [My Site](https://github.com/NicholasFu/NicholasFu.Github.io)
 * Simran
 * Camillah
-* Taisei
+* Taisei - [my website](taikurachi.github.io)
 * Augustin
 * Peter
 * Sohini
