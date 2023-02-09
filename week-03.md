@@ -5,8 +5,9 @@
 * Intro to CSS
 
 ##### Thursday February 9
+* more CSS
 * Intro to Ways of Seeing
-* more ways of seeing
+
 
 ##### Assignment 3 - for Tuesday
 * Reading:
