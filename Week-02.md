@@ -44,3 +44,4 @@
 * Tong - [Bush Response](https://github.com/NicholasFu/NicholasFu.Github.io/blob/main/week02/reading2.html)
 * Simran - [Bush Response](https://smg8249.github.io/Bush-Response/webdevweek02.html)
 * Sohini - [Bush Response]()
+* Devynne - [Bush Response](https://dcb9250.github.io/devsSecondSite.html)
