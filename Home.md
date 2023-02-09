@@ -4,7 +4,7 @@ Welcome to the webDev_A_Spring2023 wiki!
 * rebecca / rebleo - [rebecca's space!](http://rebleo.github.io)
 * Lily
 * Kaia
-* Devynne
+* Devynne - [Devynne's Site](http://dcb9250.github.io)
 * Zekai - [My Area](https://kevinch3n.github.io/)
 * Lana
 * Tong - [My Site](https://github.com/NicholasFu/NicholasFu.Github.io)
