@@ -17,7 +17,7 @@ About 1 hour and 45 minutes. Be prepared to make a website response to the "read
   * episode 3: https://www.youtube.com/watch?v=Z7wi8jd7aC4
   * episode 4: https://www.youtube.com/watch?v=5jTUebm73IY
 
-* Craft a response to the Berger “text.” This shouldn’t be a “written” response. With the bit of HTML + CSS you now know - using image, text (or sound or video) and hyperlinks to create an interactive “poster” for your interpretation of Ways of Seeing. If you’ve done any web programming before including CSS - show us what you know. And most importantly: be creative! Post a link to by your name [below]
+* Craft a response to the Berger “text.” This shouldn’t be a “written” response. With the bit of HTML + CSS you now know - using image, text (or sound or video) and hyperlinks to create an interactive “poster” for your interpretation of Ways of Seeing. Box Model properties: margin, padding, border. and images and notes.  And most importantly: be creative! Post a link to by your name [below]
 
 ##### Berger Responses
 * week01.html
