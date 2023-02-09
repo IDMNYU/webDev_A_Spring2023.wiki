@@ -37,7 +37,7 @@
 * Camillah - [Bush response](https://camillah44.github.io/week02/index.html)
 * Augustin - [Bush Response](https://augustinlanglet.github.io/week02/2ndEpicSite.html)
 * Daniel Zeng - [Week 2](https://silverlogics.github.io/DM2193/Week%202/)
-* Taisei - [my response](https://twitter.com/taikurachi/status/1622975803217829888/photo/1)
+* Taisei - [my response](https://taikurachi.github.io/blank.html)
 * Siya - [Bush Response](https://siyasachdeva.github.io/week%2002/)
 * Zekai - [Bush Response](https://kevinch3n.github.io/)
 * Lily - [Response to "As We May Think"](https://lilyhsinhai.github.io/lilyhsinhai-github.io/aswemaythink/)
