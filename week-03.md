@@ -22,9 +22,9 @@ About 1 hour and 45 minutes. Be prepared to make a website response to the "read
 ##### Berger Responses
 * Camillah - [berger response](https://camillah44.github.io/week03/index.html)
 * Simran - [Berger Response](https://smg8249.github.io/Berger-Response-/)
-* Rehma - [Berger Response] ([Rehma-6666.github.io](https://rehma-6666.github.io/Assignment3actual.html)
+* Rehma - [Berger Response]([Rehma-6666.github.io](https://rehma-6666.github.io/Assignment3actual.html)
 * Matt - [Berger Response](https://machewtops.github.io/week03/)
-* Kimmy - [Berger Response] (https://kimberly-su.github.io/index.html)
+* Kimmy - [Berger Response](https://kimberly-su.github.io/index.html)
 * Peter - [Berger Response](https://peteronuz.github.io/week03/week03index.html)
 * Angelique - [Berger Response](https://angeliquere.github.io/week03/)
 * Taisei - [Berger Response](https://taikurachi.github.io/berger.html)
