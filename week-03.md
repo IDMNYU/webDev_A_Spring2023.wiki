@@ -25,4 +25,4 @@ About 1 hour and 45 minutes. Be prepared to make a website response to the "read
 * Rehma - [Berger Response] ([Rehma-6666.github.io](https://rehma-6666.github.io/Assignment3actual.html)
 * Matt - [Berger Response](https://machewtops.github.io/week03/)
 * Kimmy - [Berger Response] (https://kimberly-su.github.io/Week03/index.html)
-* Peter - [Berger Response](https://peteronuz.github.io/week03/)
+* Peter - [Berger Response](https://peteronuz.github.io/week03/week03index.html)
