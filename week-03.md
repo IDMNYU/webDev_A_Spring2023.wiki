@@ -20,4 +20,4 @@ About 1 hour and 45 minutes. Be prepared to make a website response to the "read
 * Craft a response to the Berger “text.” This shouldn’t be a “written” response. With the bit of HTML + CSS you now know - using image, text (or sound or video) and hyperlinks to create an interactive “poster” for your interpretation of Ways of Seeing. Box Model properties: margin, padding, border. and images and notes.  And most importantly: be creative! Post a link to by your name [below]
 
 ##### Berger Responses
-* week01.html
+* Camillah - [berger response](https://camillah44.github.io/week03/index.html)
