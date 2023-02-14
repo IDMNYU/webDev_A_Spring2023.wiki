@@ -7,7 +7,7 @@ Welcome to the webDev_A_Spring2023 wiki!
 * Devynne - [Devynne's Site](http://dcb9250.github.io)
 * Zekai - [My Area](https://kevinch3n.github.io/)
 * Lana - [Lana's Site :) ](https://lanadavydov.github.io/homepage.html)
-* Tong - [My Site](NicholasFu.Github.io）
+* Tong - [My Site]([NicholasFu.Github.io](https://github.com/NicholasFu/NicholasFu.Github.io)）
 * Simran
 * Camillah - [My Home Page](https://camillah44.github.io/)
 * Taisei - [my website](http://taikurachi.github.io)
