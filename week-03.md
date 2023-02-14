@@ -21,3 +21,4 @@ About 1 hour and 45 minutes. Be prepared to make a website response to the "read
 
 ##### Berger Responses
 * Camillah - [berger response](https://camillah44.github.io/week03/index.html)
+* Simran - [Berger Response](https://smg8249.github.io/Berger-Response-/)
