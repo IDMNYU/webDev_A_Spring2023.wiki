@@ -31,5 +31,6 @@ About 1 hour and 45 minutes. Be prepared to make a website response to the "read
 * Taisei - [Berger Response](https://taikurachi.github.io/berger.html)
 * Augustin - [Berger](https://augustinlanglet.github.io/week03response/index.html)
 * Siya - [Berger Response] ([siyasachdeva.github.io](https://siyasachdeva.github.io/week%203/)
+* Sohini - [Berger Response] (https://soh2606.github.io/Week3/)
 * Daniel Zeng [Response] (https://silverlogics.github.io/DM2193/Week%203/)‘
 * Tong [Response] (https://github.com/NicholasFu/NicholasFu.Github.io/blob/main/week03/reading3.html)
