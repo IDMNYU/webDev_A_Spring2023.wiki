@@ -34,3 +34,4 @@ About 1 hour and 45 minutes. Be prepared to make a website response to the "read
 * Sohini - [Berger Response] (https://soh2606.github.io/Week3/)
 * Daniel Zeng [Response] (https://silverlogics.github.io/DM2193/Week%203/)‘
 * Tong [Response] (https://github.com/NicholasFu/NicholasFu.Github.io/blob/main/week03/reading3.html)
+* Zekai - [Berger Response](https://kevinch3n.github.io/Week%203/Berger.html)
