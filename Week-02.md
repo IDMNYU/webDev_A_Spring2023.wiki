@@ -28,7 +28,7 @@
 
 #### Bush responses:
 * [student 1](link)
-* lana - [my reponse](https://lanadavydov.github.io/hw2.html)
+* lana - [my reponse](https://lanadavydov.github.io/week2.html/hw2.html)
 * Rehma - [Bush Response]([https://rehma-6666.github.io/Assignment2.html](https://github.com/Rehma-6666/Rehma-6666.github.io/blob/main/Assignment2.html])(https://github.com/Rehma-6666/Rehma-6666.github.io/blob/main/Assignment2.html)
 * Peter - [Bush Response](https://peteronuz.github.io/)
 * Kimmy - [Bush Response] (https://kimberly-su.github.io/week01/index.html)
