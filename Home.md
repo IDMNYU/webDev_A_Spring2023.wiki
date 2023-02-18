@@ -11,7 +11,7 @@ Welcome to the webDev_A_Spring2023 wiki!
 * Camillah - [My Home Page](https://camillah44.github.io/)
 * Taisei - [my website](http://taikurachi.github.io)
 * Augustin - [main site](https://augustinlanglet.github.io/index.html)
-* Peter - [Peter's Site](https://peteronuz.github.io/LandingPage)
+* Peter - [Peter's Site](https://peteronuz.github.io/LandingPage/landingindex.html)
 * Sohini
 * Angelique / angeliquere - [angelique's site :)](http://angeliquere.github.io)
 * Siya
