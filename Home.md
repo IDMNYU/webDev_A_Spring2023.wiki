@@ -16,6 +16,6 @@ Welcome to the webDev_A_Spring2023 wiki!
 * Angelique / angeliquere - [angelique's site :)](http://angeliquere.github.io)
 * Siya
 * Rehma - [rehma's world](https://rehma-6666.github.io/)
-* Kimberly - [Kimmy's Home Page] (https://kimberly-su.github.io/index.html)
+* Kimberly - [Kimmy's Home Page](https://kimberly-su.github.io/index.html)
 * Matt - [matt's site](https://machewtops.github.io/)
 * Daniel - https://silverlogics.github.io/DM2193/
