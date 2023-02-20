@@ -31,7 +31,6 @@
 * lana - [my reponse](https://lanadavydov.github.io/week2.html/hw2.html)
 * Rehma - [Bush Response]([https://rehma-6666.github.io/Assignment2.html](https://github.com/Rehma-6666/Rehma-6666.github.io/blob/main/Assignment2.html])(https://github.com/Rehma-6666/Rehma-6666.github.io/blob/main/Assignment2.html)
 * Peter - [Bush Response](https://peteronuz.github.io/)
-* Kimmy - [Bush Response] (https://kimberly-su.github.io/Week02/index.html)
 * Matt - [Bush Response](https://machewtops.github.io/week02/)
 * Angelique - [Reading Response for As We May Think](https://angeliquere.github.io/)
 * Camillah - [Bush response](https://camillah44.github.io/week02/index.html)
@@ -45,3 +44,4 @@
 * Simran - [Bush Response](https://smg8249.github.io/Bush-Response/webdevweek02.html)
 * Sohini - [Bush Response](https://soh2606.github.io/Week%202/week2.html)
 * Devynne - [Bush Response](https://dcb9250.github.io/devsSecondSite.html)
+* Kimmy - [Bush Response] (https://kimberly-su.github.io/Week02/index.html)
