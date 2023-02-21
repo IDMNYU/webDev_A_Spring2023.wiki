@@ -16,3 +16,5 @@
 #### Thursday Feb 23
 * Personal Effects response site pair programming studio
 * responsive grids
+
+please post you and yr partner's name below
