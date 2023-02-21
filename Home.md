@@ -1,7 +1,5 @@
-Welcome to the webDev_A_Spring2023 wiki!
 ##### Class Participants 
 ###### please list your github user name along with the link!
-* rebecca / rebleo - [rebecca's space!](http://rebleo.github.io)
 * Lily
 * Kaia
 * Devynne - [Devynne's Site](http://dcb9250.github.io)
