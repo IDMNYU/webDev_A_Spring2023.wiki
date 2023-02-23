@@ -1,4 +1,4 @@
-#### Tuesday Feb 28
+#### Tuesday Feb 28 - Assignment #3 Due
 * Discuss Sharif response sites:
   * Lana and Devynne - 
   * Kaia and Taisei -
@@ -7,7 +7,7 @@
   * Angelique, Lily and Matt -
 * CSS Grids
 
-##### Read either of the below texts in advance of Thursday's class
+##### Assignment #4 Animation - Read either of the below texts in advance of Thursday's class
 * [Disney's 12 Principles of Animation](https://oldobjectsnewideas.com/_reading/Disney12Principles.pdf), 
 * Richard William's - [Bouncing Ball Tutorial](https://oldobjectsnewideas.com/_reading/richardWilliams.pdf)
 
