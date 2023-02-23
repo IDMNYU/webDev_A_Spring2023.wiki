@@ -22,9 +22,4 @@
 * Personal Effects response site pair programming studio
 * responsive grids
 
-please post you and yr partner's name below
-* Lana and Devynne -
-* Kaia and Taisei -
-* Peter, Siya, Sohini - 
-* Augustin and Kimmy - 
-* Angelique, Lily and Matt -
+please post you and yr partner's name [here](https://github.com/IDMNYU/webDev_A_Spring2023/wiki/Week-06#discuss-sharif-response-sites)
