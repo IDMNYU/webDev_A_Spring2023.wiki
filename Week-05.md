@@ -4,6 +4,7 @@
 
 #### Ways of Seeing positioning assignment
 * Augustin
+* Matt & Lily - [Ways of Seeing](https://machewtops.github.io/week04/)
 
 ##### Assignment #3 for Tuesday 28
 * Pair programming #1 Using Flex Display create an interactive response to the Sharif reading.
