@@ -7,7 +7,7 @@
 * Matt & Lily - [Ways of Seeing](https://machewtops.github.io/week04/)
 * Taisei & Kaia - [Ways of Seeing](https://taikurachi.github.io/classwork/group.html)
 * Daniel Zeng [CSS positioning](https://silverlogics.github.io/DM2193/Week%204/)
-* Camillah & Rehma - [ugh](camillah44.github.io/exercises/ex-1/ex-1.html)
+* Camillah & Rehma - [ugh](https://camillah44.github.io/exercises/ex-1/ex-1.html)
 * Angelique & Ronnie - [positioning](https://angeliquere.github.io/positioning/)
 
 ##### Assignment #3 for Tuesday 28
