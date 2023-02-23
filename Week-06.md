@@ -7,9 +7,13 @@
   * Angelique, Lily and Matt -
 * CSS Grids
 
-#### Thursday March 2
-* Intro to net.art
-* CSS Animations
+##### Read either of the below texts in advance of Thursday's class
+* [Disney's 12 Principles of Animation](https://oldobjectsnewideas.com/_reading/Disney12Principles.pdf), 
+* Richard William's - [Bouncing Ball Tutorial](https://oldobjectsnewideas.com/_reading/richardWilliams.pdf)
 
-##### net.art projects:
-*
+#### Thursday March 2
+Animating in the browser
+* css animations
+* hosting a p5 sketch on yr site
+
+##### Animation Response Sites:
