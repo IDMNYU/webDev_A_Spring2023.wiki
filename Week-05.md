@@ -3,7 +3,6 @@
 * intro to Responsive CSS
 
 #### Ways of Seeing positioning assignment
-* Augustin
 * Matt & Lily - [Ways of Seeing](https://machewtops.github.io/week04/)
 * Taisei & Kaia - [Ways of Seeing](https://taikurachi.github.io/classwork/group.html)
 * Daniel Zeng [CSS positioning](https://silverlogics.github.io/DM2193/Week%204/)
