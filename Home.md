@@ -17,3 +17,4 @@
 * Kimberly - [Kimmy's Home Page](https://kimberly-su.github.io/index.html)
 * Matt - [matt's site](https://machewtops.github.io/)
 * Daniel - https://silverlogics.github.io/DM2193/
+*Simran - [My Site](https://smg8249.github.io/Website-Home/)
