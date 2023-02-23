@@ -2,6 +2,9 @@
 * Group Annotate - Personal Effects - Solmaz Sharif
 * intro to Responsive CSS
 
+#### Ways of Seeing positioning assignment
+* Augustin
+
 ##### Assignment #3 for Tuesday 28
 * Pair programming #1 Using Flex Display create an interactive response to the Sharif reading.
 * Your site must include: - 
