@@ -1,6 +1,6 @@
 ##### Class Participants 
 ###### please list your github user name along with the link!
-* Lily
+* Lily - [Lily's Site](https://lilyhsinhai.github.io/lilyhsinhai/)
 * Kaia
 * Devynne - [Devynne's Site](http://dcb9250.github.io)
 * Zekai - [My Area](https://kevinch3n.github.io/)
