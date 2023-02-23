@@ -8,3 +8,6 @@
 
 #### Thursday March 2
 * CSS Animations
+
+##### net.art projects:
+*
