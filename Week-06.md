@@ -8,6 +8,7 @@
 * CSS Grids
 
 #### Thursday March 2
+* Intro to net.art
 * CSS Animations
 
 ##### net.art projects:
