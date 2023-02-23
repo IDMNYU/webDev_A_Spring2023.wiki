@@ -20,6 +20,4 @@
 
 #### Thursday Feb 23
 * Personal Effects response site pair programming studio
-
-##### Assignment For Tuesday:
-Post you and yr partner's name [here](https://github.com/IDMNYU/webDev_A_Spring2023/wiki/Week-06#discuss-sharif-response-sites)
+  * Assignment For Tuesday: Post you and yr partner's name [here](https://github.com/IDMNYU/webDev_A_Spring2023/wiki/Week-06#discuss-sharif-response-sites)
