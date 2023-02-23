@@ -27,5 +27,4 @@ please post you and yr partner's name below
 * Kaia and Taisei -
 * Peter, Siya, Sohini - 
 * Augustin and Kimmy - 
-* Lily and Ronnie(Simran) -
-* Angelique and Matt -
+* Angelique, Lily and Matt -
