@@ -8,6 +8,7 @@
 * Taisei & Kaia - [Ways of Seeing](https://taikurachi.github.io/classwork/group.html)
 * Daniel Zeng [CSS positioning](https://silverlogics.github.io/DM2193/Week%204/)
 * Camillah & Rehma - [ugh](camillah44.github.io/exercises/ex-1/ex-1.html)
+* Angelique & Ronnie - [positioning](https://angeliquere.github.io/positioning/)
 
 ##### Assignment #3 for Tuesday 28
 * Pair programming #1 Using Flex Display create an interactive response to the Sharif reading.
