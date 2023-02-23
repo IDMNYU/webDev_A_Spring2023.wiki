@@ -11,7 +11,7 @@
 * Augustin - [main site](https://augustinlanglet.github.io/index.html)
 * Peter - [Peter's Site](https://peteronuz.github.io/LandingPage/landingindex.html)
 * Sohini
-* Angelique / angeliquere - [angelique's site :)](http://angeliquere.github.io)
+* Angelique / angeliquere - [angelique's site](http://angeliquere.github.io)
 * Siya
 * Rehma - [rehma's world](https://rehma-6666.github.io/)
 * Kimberly - [Kimmy's Home Page](https://kimberly-su.github.io/index.html)
