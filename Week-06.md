@@ -1,9 +1,10 @@
 #### Tuesday Feb 28
 ##### Discuss Sharif response sites:
-* my site
-* our site
-* etc
-
+* Lana and Devynne -
+* Kaia and Taisei -
+* Peter, Siya, Sohini - 
+* Augustin and Kimmy - 
+* Angelique, Lily and Matt -
 
 
 #### Thursday March 2
