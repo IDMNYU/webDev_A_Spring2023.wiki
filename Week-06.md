@@ -6,6 +6,7 @@
   * Augustin and Kimmy - 
   * Angelique, Lily and Matt -
   * Daniel Zeng - ()
+  * Zekai and Tong - 
 * CSS Grids
 
 ##### Assignment #4 Animation - Read either of the below texts in advance of Thursday's class
