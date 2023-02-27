@@ -10,6 +10,7 @@
 * Angelique & Ronnie - [positioning](https://angeliquere.github.io/positioning/)
 * Peter, Siya and Sohini - [positioning](https://Soh2606.github.io/bergergroup/index.html)
 * Augustin and Kimberly - [positioning](https://augustinlanglet.github.io/WoS/index.html)
+* Zekai and Tong - [Ways of Seeing](https://kevinch3n.github.io/Week%205/waysofseeing.html)
 
 ##### Assignment #3 for Tuesday 28
 * Pair programming #1 Using Flex Display create an interactive response to the Sharif reading.
