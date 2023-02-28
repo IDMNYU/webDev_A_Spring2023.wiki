@@ -5,8 +5,10 @@
   * Peter, Siya, Sohini - [responses](https://siyasachdeva.github.io/SiyaSohiniPeter2//week5exerciseindex.html)
   * Augustin and Kimmy - [response](https://augustinlanglet.github.io/week05/page1.html)
   * Angelique, Lily and Matt - [responsive!](https://lilyhsinhai.github.io/lilyhsinhai/personaleffects(group)/)
+  * Lily and Ronnie - [Sharif Response](https://smg8249.github.io/Sharif-Response/)
   * Daniel Zeng - [Sharif](https://silverlogics.github.io/DM2193/Week%205/)
   * Camillah and Rehma - [Our Response](https://camillah44.github.io/week05/start)
+
 * CSS Grids
 
 ##### Assignment #4 Animation - Read either of the below texts in advance of Thursday's class
