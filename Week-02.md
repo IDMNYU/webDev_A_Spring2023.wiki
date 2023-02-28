@@ -18,7 +18,7 @@
 * Angelique - [Reading Response for As We May Think](angeliquere.github.io/)
 * Rehma - [Harvey Response](https://github.com/Rehma-6666/Rehma-6666.github.io/blob/e28d344e5f0a5f7dd4a62c88f5a07f1cb2c89307/Project%202.html)
 * Devynne - [Harvey Response](https://dcb9250.github.io/DevFirstSite.html)
-* Taisei - [Harvey Response](https://taikurachi.github.io/homework.html)
+* Taisei - [Harvey Response](https://taikurachi.github.io/week1/homework.html)
 * Simran - [Harvey Response](https://smg8249.github.io/Harvey-Response-/test.html)
 ##### Assignment for Tuesday
 * Reading:  
