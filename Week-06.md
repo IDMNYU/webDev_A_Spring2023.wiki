@@ -5,7 +5,7 @@
   * Peter, Siya, Sohini - [responses](https://siyasachdeva.github.io/SiyaSohiniPeter/)
   * Augustin and Kimmy - 
   * Angelique, Lily and Matt - [responsive!](https://lilyhsinhai.github.io/lilyhsinhai/personaleffects(group)/)
-  * Daniel Zeng - ()
+  * Daniel Zeng - [Sharif](https://silverlogics.github.io/DM2193/Week%205/)
   * Zekai and Tong - 
   * Camillah and Rehma - [Our Response](https://camillah44.github.io/week05/start)
 * CSS Grids
