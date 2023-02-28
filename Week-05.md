@@ -8,7 +8,7 @@
 * Daniel Zeng [CSS positioning](https://silverlogics.github.io/DM2193/Week%204/)
 * Camillah & Rehma - [ugh](https://camillah44.github.io/exercises/ex-1/ex-1.html)
 * Angelique & Ronnie - [positioning](https://angeliquere.github.io/positioning/)
-* Peter, Siya and Sohini - [positioning](https://Soh2606.github.io/bergergroup/index.html)
+* Peter, Siya and Sohini - [positioning](https://siyasachdeva.github.io/SiyaSohiniPeter/week5exerciseindex.html)
 * Augustin and Kimberly - [positioning](https://augustinlanglet.github.io/WoS/index.html)
 * Zekai and Tong - [Ways of Seeing](https://kevinch3n.github.io/Week%205/waysofseeing.html)
 
