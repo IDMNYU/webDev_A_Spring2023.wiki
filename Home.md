@@ -9,7 +9,7 @@
 * Camillah - [My Home Page](https://camillah44.github.io/)
 * Taisei - [my website](http://taikurachi.github.io)
 * Augustin - [main site](https://augustinlanglet.github.io/index.html)
-* Peter - [Peter's Site](http://peteronuz.github.io/LandingPage/landingindex.html)
+* Peter - [Peter's Site](file:///C:/Users/peter/OneDrive/Desktop/webdev/peteronuz.github.io/LandingPage/landingindex.html)
 * Sohini
 * Angelique / angeliquere - [angelique's site](http://angeliquere.github.io)
 * Siya - [my website]([siyasachdeva.github.io](https://siyasachdeva.github.io/%20main/)
