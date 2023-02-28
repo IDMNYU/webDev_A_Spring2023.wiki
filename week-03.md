@@ -28,7 +28,7 @@ About 1 hour and 45 minutes. Be prepared to make a website response to the "read
 * Peter - [Berger Response](https://peteronuz.github.io/week03/week03index.html)
 * Lana - [My Berger Response](https://lanadavydov.github.io/week3.html/assignment3.html)
 * Angelique - [Berger Response](https://angeliquere.github.io/week03/)
-* Taisei - [Berger Response](https://taikurachi.github.io/berger.html)
+* Taisei - [Berger Response](https://taikurachi.github.io/week3/berger.html)
 * Augustin - [Berger](https://augustinlanglet.github.io/week03response/index.html)
 * Siya - [Berger Response] ([siyasachdeva.github.io](https://siyasachdeva.github.io/week%203/)
 * Sohini - [Berger Response] (https://soh2606.github.io/Week3/)
