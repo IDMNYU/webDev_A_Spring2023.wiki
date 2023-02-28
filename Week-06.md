@@ -4,7 +4,7 @@
   * Kaia and Taisei -
   * Peter, Siya, Sohini - 
   * Augustin and Kimmy - 
-  * Angelique, Lily and Matt -
+  * Angelique, Lily and Matt - [responsive!] (https://lilyhsinhai.github.io/lilyhsinhai/personaleffects(group)/)
   * Daniel Zeng - ()
   * Zekai and Tong - 
 * CSS Grids
