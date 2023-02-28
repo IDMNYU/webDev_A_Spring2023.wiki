@@ -2,7 +2,7 @@
 * Discuss Sharif response sites:
   * Lana and Devynne - 
   * Kaia and Taisei - 
-  * Peter, Siya, Sohini - 
+  * Peter, Siya, Sohini - [responses](https://siyasachdeva.github.io/SiyaSohiniPeter/)
   * Augustin and Kimmy - 
   * Angelique, Lily and Matt - [responsive!](https://lilyhsinhai.github.io/lilyhsinhai/personaleffects(group)/)
   * Daniel Zeng - ()
