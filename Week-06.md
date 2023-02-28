@@ -2,7 +2,7 @@
 * Discuss Sharif response sites:
   * Lana and Devynne - [Our Sharif Response](https://lanadavydov.github.io/week6.html/inclass.html)
   * Kaia and Taisei - [response](https://github.com/kaiabkr/kaiabkr.github.io/Week5/index.html)
-  * Peter, Siya, Sohini - [responses](https://siyasachdeva.github.io/SiyaSohiniPeter/)
+  * Peter, Siya, Sohini - [responses](https://siyasachdeva.github.io/SiyaSohiniPeter2//week5exerciseindex.html)
   * Augustin and Kimmy - [response](https://augustinlanglet.github.io/week05/page1.html)
   * Angelique, Lily and Matt - [responsive!](https://lilyhsinhai.github.io/lilyhsinhai/personaleffects(group)/)
   * Daniel Zeng - [Sharif](https://silverlogics.github.io/DM2193/Week%205/)
