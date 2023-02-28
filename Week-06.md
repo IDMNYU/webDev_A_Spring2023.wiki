@@ -1,7 +1,7 @@
 #### Tuesday Feb 28 - Assignment #3 Due
 * Discuss Sharif response sites:
   * Lana and Devynne - [Our Sharif Response](https://lanadavydov.github.io/week6.html/inclass.html)
-  * Kaia and Taisei - [response]((https://github.com/kaiabkr/kaiabkr.github.io)/Week5/)
+  * Kaia and Taisei - [response](https://github.com/kaiabkr/kaiabkr.github.io/Week5/)
   * Peter, Siya, Sohini - [responses](https://siyasachdeva.github.io/SiyaSohiniPeter/)
   * Augustin and Kimmy - 
   * Angelique, Lily and Matt - [responsive!](https://lilyhsinhai.github.io/lilyhsinhai/personaleffects(group)/)
