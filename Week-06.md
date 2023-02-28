@@ -6,7 +6,6 @@
   * Augustin and Kimmy - [response](https://augustinlanglet.github.io/week05/page1.html)
   * Angelique, Lily and Matt - [responsive!](https://lilyhsinhai.github.io/lilyhsinhai/personaleffects(group)/)
   * Daniel Zeng - [Sharif](https://silverlogics.github.io/DM2193/Week%205/)
-  * Zekai and Tong - 
   * Camillah and Rehma - [Our Response](https://camillah44.github.io/week05/start)
 * CSS Grids
 
