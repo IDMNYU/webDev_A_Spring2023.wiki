@@ -20,6 +20,6 @@
 #### Thursday March 2
 Animating in the browser
 * css animations
-* hosting a p5 sketch on yr site
+
 
 ##### Animation Response Sites:
