@@ -14,7 +14,7 @@
 * Angelique / angeliquere - [angelique's site](http://angeliquere.github.io)
 * Siya - [my website]([siyasachdeva.github.io](https://siyasachdeva.github.io/%20main/)
 * Rehma - [rehma's world](https://rehma-6666.github.io/)
-* Kimberly - [Kimmy's Home Page](https://kimberly_su18.github.io/index.html)
+* Kimberly - [Kimmy's Home Page](https://kimberly-su.github.io/index.html)
 * Matt - [matt's site](https://machewtops.github.io/)
 * Daniel - https://silverlogics.github.io/DM2193/
 * Simran - [My Site](https://smg8249.github.io/Website-Home/)
