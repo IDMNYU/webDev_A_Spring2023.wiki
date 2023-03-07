@@ -31,3 +31,4 @@ Animating in the browser
 * Lily - [animation](https://lilyhsinhai.github.io/lilyhsinhai/cssanimation/)
 * Lana - [animation assignment :)](https://lanadavydov.github.io/week6animation.html/animation.html)
 * Angelique - [CSS Animation](https://angeliquere.github.io/cssanimation/)
+* Tong - [CSS Animation] (https://nicholasfu.github.io/week06/animation.html)
