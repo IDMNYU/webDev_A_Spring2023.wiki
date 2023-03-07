@@ -27,4 +27,5 @@ Animating in the browser
 * Rehma -[CSS Animation] (https://rehma-6666.github.io/Animation.html)
 * Taisei - [animation](https://taikurachi.github.io/week7)
 * Ronnie - [CSS Animation] (https://smg8249.github.io/Animation-in-the-Browser-/)
+* Siya - [Animation](https://siyasachdeva.github.io/animation/)
 
