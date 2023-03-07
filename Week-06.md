@@ -27,3 +27,4 @@ Animating in the browser
 * Rehma - [CSS Animation](https://rehma-6666.github.io/Animation.html)
 * Lily - [animation](https://lilyhsinhai.github.io/lilyhsinhai/cssanimation/)
 * Sohini - [Animation](https://soh2606.github.io/aniMonster/monster.html)
+* Lana - [animation assignment :) ](https://lanadavydov.github.io/week6animation.html/animation.html) 
