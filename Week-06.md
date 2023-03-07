@@ -25,4 +25,3 @@ Animating in the browser
 ##### Animation Response Sites:
 * Kimmy - [CSS Animation](https://kimberly-su.github.io/Week07/matcha.html)
 * Rehma -[CSS Animation] (https://rehma-6666.github.io/Animation.html)
-* Tong - [CSS Animation] (https://nicholasfu.github.io/week06/animation.html)
