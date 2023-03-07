@@ -26,3 +26,4 @@ Animating in the browser
 * Kimmy - [CSS Animation](https://kimberly-su.github.io/Week07/matcha.html)
 * Rehma - [CSS Animation](https://rehma-6666.github.io/Animation.html)
 * Lily - [animation](https://lilyhsinhai.github.io/lilyhsinhai/cssanimation/)
+* Sohini - [Animation](https://soh2606.github.io/aniMonster/monster.html)
