@@ -28,4 +28,4 @@ Animating in the browser
 * Lily - [animation](https://lilyhsinhai.github.io/lilyhsinhai/cssanimation/)
 * Sohini - [Animation](https://soh2606.github.io/aniMonster/monster.html)
 * Lana - [animation assignment :) ](https://lanadavydov.github.io/week6animation.html/animation.html) 
-* Peter - [CSS animation] (https://peteronuz.github.io/week06/week06.html)
+* Peter - [CSS animation](https://peteronuz.github.io/week06/week06.html)
