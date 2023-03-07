@@ -26,6 +26,6 @@ Animating in the browser
 * Kimmy - [CSS Animation](https://kimberly-su.github.io/Week07/matcha.html)
 * Rehma -[CSS Animation] (https://rehma-6666.github.io/Animation.html)
 * Taisei - [animation](https://taikurachi.github.io/week7)
-* Ronnie - [CSS Animation] (https://smg8249.github.io/Animation-in-the-Browser-/)
+* Ronnie - [CSS Animation](https://smg8249.github.io/Animation-in-the-Browser-/)
 * Siya - [Animation](https://siyasachdeva.github.io/animation/)
 
