@@ -34,5 +34,5 @@ Animating in the browser
 * Tong - [CSS Animation](https://nicholasfu.github.io/week06/animation.html)
 * Peter - [CSS Animation](https://peteronuz.github.io/week06/week06.html)
 * Matt - [CSS animation](https://machewtops.github.io/week06/)
-*Sohini - [Animation](https://Soh2606.github.io/aniMonster/monster.html)
+* Sohini - [Animation](https://Soh2606.github.io/aniMonster/monster.html)
 
