@@ -30,3 +30,4 @@ Animating in the browser
 * Siya - [Animation](https://siyasachdeva.github.io/animation/)
 * Lily - [animation](https://lilyhsinhai.github.io/lilyhsinhai/cssanimation/)
 * Lana - [animation assignment :)](https://lanadavydov.github.io/week6animation.html/animation.html)
+* Matt - [CSS animation](https://machewtops.github.io/week06/)
