@@ -32,3 +32,5 @@ Animating in the browser
 * Lana - [animation assignment :)](https://lanadavydov.github.io/week6animation.html/animation.html)
 * Angelique - [CSS Animation](https://angeliquere.github.io/cssanimation/)
 * Tong - [CSS Animation] (https://nicholasfu.github.io/week06/animation.html)
+* Peter - [CSS Animation](https://peteronuz.github.io/week06/week06.html)
+
