@@ -29,4 +29,4 @@ Animating in the browser
 * Ronnie - [CSS Animation] (https://smg8249.github.io/Animation-in-the-Browser-/)
 * Siya - [Animation](https://siyasachdeva.github.io/animation/)
 * Lily - [animation](https://lilyhsinhai.github.io/lilyhsinhai/cssanimation/)
-
+* Lana - [animation assignment :)](https://lanadavydov.github.io/week6animation.html/animation.html)
