@@ -3,7 +3,7 @@
 * running a p5 sketch the browser
 
 ##### Assignment
-* read: [web work - a history of net art](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://oldobjectsnewideas.com/_reading/greene_netart.pdf)
+* read: [web work - a history of net art](https://oldobjectsnewideas.com/_reading/greene_netart.pdf)
 * research networked artworks for [yr next project](https://github.com/IDMNYU/webDev_D_Spring2023/tree/main/week07#---pair-programming-presentation-netart-project)
 
 #### Thursday March 9
