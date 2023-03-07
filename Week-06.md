@@ -38,3 +38,4 @@ Animating in the browser
 * Zekai - [CSS Animation](https://kevinch3n.github.io/Week%206/ani.html)
 * Augustin - [Animation](https://augustinlanglet.github.io/week06/animation.html)
 * Daniel Zeng - [Animate](https://silverlogics.github.io/DM2193/Week%206/)
+* Camillah - [animation](https://camillah44.github.io/week06/)
