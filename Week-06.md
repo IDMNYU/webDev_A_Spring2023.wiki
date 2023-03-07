@@ -32,3 +32,4 @@ Animating in the browser
 * Camillah - [animation](https://camillah44.github.io/week06/)
 * Angelique - [CSS animation](https://angeliquere.github.io/cssanimation/)
 * Matt - [CSS Animation](https://machewtops.github.io/week06/)
+* Siya - [Animation](https://siyasachdeva.github.io/animation/)
