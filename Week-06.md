@@ -31,7 +31,7 @@ Animating in the browser
 * Lily - [animation](https://lilyhsinhai.github.io/lilyhsinhai/cssanimation/)
 * Lana - [animation assignment :)](https://lanadavydov.github.io/week6animation.html/animation.html)
 * Angelique - [CSS Animation](https://angeliquere.github.io/cssanimation/)
-* Tong - [CSS Animation] (https://nicholasfu.github.io/week06/animation.html)
+* Tong - [CSS Animation](https://nicholasfu.github.io/week06/animation.html)
 * Peter - [CSS Animation](https://peteronuz.github.io/week06/week06.html)
 * Matt - [CSS animation](https://machewtops.github.io/week06/)
 
