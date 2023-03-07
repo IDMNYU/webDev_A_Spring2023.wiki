@@ -35,4 +35,5 @@ Animating in the browser
 * Peter - [CSS Animation](https://peteronuz.github.io/week06/week06.html)
 * Matt - [CSS animation](https://machewtops.github.io/week06/)
 * Sohini - [Animation](https://Soh2606.github.io/aniMonster/monster.html)
+* Zekai - [CSS Animation](https://kevinch3n.github.io/Week%206/ani.html)
 
