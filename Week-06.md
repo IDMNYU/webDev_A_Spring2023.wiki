@@ -37,3 +37,4 @@ Animating in the browser
 * Sohini - [Animation](https://Soh2606.github.io/aniMonster/monster.html)
 * Zekai - [CSS Animation](https://kevinch3n.github.io/Week%206/ani.html)
 * Augustin - [Animation](https://augustinlanglet.github.io/week06/animation.html)
+* Daniel Zeng - [Animate](https://silverlogics.github.io/DM2193/Week%206/)
