@@ -9,6 +9,7 @@
 #### pair programming pairs:
 * Matt, Angelique, & Lily - Heritage Gold
 * Zekai, Tong
+* Augustin & Camillah
 #### Thursday March 9
 * No class
 
