@@ -8,6 +8,7 @@
 
 #### pair programming pairs:
 * Matt, Angelique, & Lily - Heritage Gold
+* Lana & Devynne
 * Zekai, Tong
 * Augustin & Camillah - Floodnet
 #### Thursday March 9
