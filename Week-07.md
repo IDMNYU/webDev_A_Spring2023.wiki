@@ -11,6 +11,7 @@
 * Lana & Devynne
 * Zekai, Tong
 * Augustin & Camillah - Floodnet
+* Kimmy & Peter - 
 #### Thursday March 9
 * No class
 
