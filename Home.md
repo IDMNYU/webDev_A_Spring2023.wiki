@@ -10,7 +10,7 @@
 * Taisei - [my website](http://taikurachi.github.io)
 * Augustin - [main site](https://augustinlanglet.github.io/index.html)
 * Peter - [Peter's Site](https://peteronuz.github.io/LandingPage/landingindex.html)
-* Sohini - [Sohini's Site](https://Soh2606.github.io/landing page folder/landingPage.html)
+* Sohini - [Sohini's Site]()
 * Angelique / angeliquere - [angelique's site](http://angeliquere.github.io)
 * Siya - [my website]([siyasachdeva.github.io](https://siyasachdeva.github.io/%20main/)
 * Rehma - [rehma's world](https://rehma-6666.github.io/)
