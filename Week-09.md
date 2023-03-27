@@ -3,5 +3,5 @@
 * break into pairs for programming
   * net.art studio
 
-#### Thursday March 30presentations DUE
+#### Thursday March 30
 * net.art studio
