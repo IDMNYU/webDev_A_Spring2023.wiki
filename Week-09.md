@@ -2,7 +2,7 @@
 * intro to net.art
 * break into pairs for programming
   * net.art studio pairs + projects!
-  * matt + angelique - One Terabyte of Kilobyte Age
+  * matt + angelique - [One Terabyte of Kilobyte Age](https://anthology.rhizome.org/one-terabyte-of-kilobyte-age)
   * Rehma + Taisei - The Dollie Clone
   * Kimmy & Peter - LOVE
   * Daniel Zeng - [Form Art](https://anthology.rhizome.org/form-art)
