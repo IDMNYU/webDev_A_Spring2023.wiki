@@ -9,7 +9,7 @@
 #### pair programming pairs:
 * Matt, Angelique, & Lily - Heritage Gold
 * Lana & Devynne
-* Zekai, Tong
+* Zekai, Tong - Get well soon
 * Augustin & Camillah - Floodnet
 * Kimmy & Peter - LOVE
 #### Thursday March 9
