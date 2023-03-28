@@ -2,7 +2,7 @@
 * intro to net.art
 * break into pairs for programming
   * net.art studio pairs + projects!
-  * matt + angelique - heritage gold
+  * matt + angelique - One Terabyte of Kilobyte Age
   * Rehma + Taisei - The Dollie Clone
   * Kimmy & Peter - LOVE
   * Daniel Zeng - [Form Art](https://anthology.rhizome.org/form-art)
