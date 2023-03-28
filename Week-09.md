@@ -4,6 +4,7 @@
   * net.art studio pairs + projects!
   * matt + angelique - heritage gold
   * Rehma + Taisei - The Dollie Clone
+  * Kimmy & Peter - LOVE
   
 
 #### Thursday March 30
