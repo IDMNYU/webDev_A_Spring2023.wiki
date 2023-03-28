@@ -6,6 +6,7 @@
   * Rehma + Taisei - The Dollie Clone
   * Kimmy & Peter - LOVE
   * Daniel Zeng - [Form Art](https://anthology.rhizome.org/form-art)
+  * Lana & Devynne - [the revolving internet :)](https://anthology.rhizome.org/the-revolving-internet)
   
 
 #### Thursday March 30
