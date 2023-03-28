@@ -3,6 +3,7 @@
 * break into pairs for programming
   * net.art studio pairs + projects!
   * matt + angelique - heritage gold
+  * Rehma + Taisei - The Dollie Clone
   
 
 #### Thursday March 30
