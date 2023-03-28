@@ -5,7 +5,7 @@
   * matt + angelique - heritage gold
   * Rehma + Taisei - The Dollie Clone
   * Kimmy & Peter - LOVE
-  * Daniel Zeng [Form Art](https://anthology.rhizome.org/form-art)
+  * Daniel Zeng - [Form Art](https://anthology.rhizome.org/form-art)
   
 
 #### Thursday March 30
