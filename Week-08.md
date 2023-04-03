@@ -7,4 +7,3 @@
 * Intro to [net.art pair programming project](https://github.com/IDMNYU/webDev_A_Spring2023/tree/master/week07)
 
 
-file:///C:/Users/rehma/OneDrive/Desktop/WebDevelopmentFolder/Rehma-6666.github.io/DollRelationship.html
