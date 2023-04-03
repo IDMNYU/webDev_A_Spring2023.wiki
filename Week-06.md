@@ -40,4 +40,4 @@ Animating in the browser
 * Daniel Zeng - [Animate](https://silverlogics.github.io/DM2193/Week%206/)
 * Camillah - [animation](https://camillah44.github.io/week06/)
 * Devynne - [Animation](https://dcb9250.github.io/animation_Response.html)
-*Rehma- [Animation](file:///C:/Users/rehma/OneDrive/Desktop/WebDevelopmentFolder/Rehma-6666.github.io/Introduction[Doll](file:///C:/Users/rehma/OneDrive/Desktop/WebDevelopmentFolder/Rehma-6666.github.io/IntroductionDoll.html).html)
+*Rehma- (file:///C:/Users/rehma/OneDrive/Desktop/WebDevelopmentFolder/Rehma-6666.github.io/Introduction[Doll](file:///C:/Users/rehma/OneDrive/Desktop/WebDevelopmentFolder/Rehma-6666.github.io/IntroductionDoll.html).html)
