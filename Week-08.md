@@ -5,3 +5,5 @@
 #### Thursday March 23
 * Intro to net.art 
 * Intro to [net.art pair programming project](https://github.com/IDMNYU/webDev_A_Spring2023/tree/master/week07)
+
+Rehma: (file:///C:/Users/rehma/OneDrive/Desktop/WebDevelopmentFolder/Rehma-6666.github.io/IntroductionDoll.html)
