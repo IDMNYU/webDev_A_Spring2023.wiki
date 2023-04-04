@@ -1,6 +1,6 @@
 #### Tuesday April 4 - Assignment#4/5 net.art DUE
 * net.art presentations:
-  * Kimmy and Peter - [Love, Peter and Kimmy]
+  * Kimmy and Peter - [Love, Peter and Kimmy](https://kimberly-su.github.io/Week09/lovemain.html)
   * etc
   * etc
 
