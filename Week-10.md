@@ -1,7 +1,7 @@
 #### Tuesday April 4 - Assignment#4/5 net.art DUE
 * net.art presentations:
   * Peter and Kimmy - [Love, Peter and Kimmy](https://kimberly-su.github.io/Week09/lovemain.html)
-  * etc
+  * Zekai and Tong - [Get well soon](https://kevinch3n.github.io/)
   * etc
 
 ##### Thursday April 6
