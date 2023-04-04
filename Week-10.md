@@ -3,6 +3,7 @@
   * Peter and Kimmy - [Love, Peter and Kimmy](https://kimberly-su.github.io/Week09/lovemain.html)
   * Zekai and Tong - [Get well soon](https://kevinch3n.github.io/)
   * Augustin & Camillah - [FLOODNET](https://camillah44.github.io/week07/pages/index.html)
+  * Lana and Devynne - [The Revolving Internet](https://lanadavydov.github.io/week9.html/slide1.html)
   * Matt & Angelique - [One Terabyte of Kilobyte Age](https://machewtops.github.io/week09/)
 
 ##### Thursday April 6
