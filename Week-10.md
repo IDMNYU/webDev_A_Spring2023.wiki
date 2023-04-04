@@ -8,7 +8,8 @@
   * Matt & Angelique - [One Terabyte of Kilobyte Age](https://machewtops.github.io/week09/)
   * Daniel Zeng - [Form Art](https://silverlogics.github.io/DM2193/Week%209/)
   * Siya & Sohini - [My Boyfriend Came Back from the War](https://siyasachdeva.github.io/homepage02/homepage.html)
-  *Taisei & Rehma - [Dollie](https://taikurachi.github.io/netArt)
+ 
+ *Taisei & Rehma - [Dollie](https://taikurachi.github.io/netArt)
 
 ##### Thursday April 6
 * class site check in
