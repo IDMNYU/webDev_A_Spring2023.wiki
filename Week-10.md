@@ -20,4 +20,4 @@
 ##### Assignment
   * Read: [w3 - what is the DOM?](https://www.w3.org/TR/DOM-Level-1/introduction.html)
   * Read: [How to Apply CSS Styles to Page Elements Using JS](https://medium.com/javascript-in-plain-english/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de)
-  * Work on your button code and come to class on Tuesday prepared to shar your work with the class
+  * Work on your button code and come to class on Tuesday prepared to shar your work with the class. You must include at lest three CSS properties from the js style object not included in the class code.
