@@ -10,6 +10,7 @@
 * Daniel Zeng: [Button](https://silverlogics.github.io/DM2193/Week%2010/)
 * Sohini, Peter and Siya: [Button](https://Soh2606.github.io/Java%20Trials/Exp.html)
 * Rehma: [Button] (file:///C:/Users/rehma/OneDrive/Desktop/WebDevelopmentFolder/Rehma-6666.github.io/Button/Button.html)
+* Taisei [button](https://taikurachi.github.io/jspractice/html)
 
 ##### Assignment:
 Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work [here]() by the start of class. 
