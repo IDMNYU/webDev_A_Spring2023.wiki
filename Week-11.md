@@ -3,7 +3,7 @@
 * intro to the medium is the message
 
 ##### buttons!
-* Kimmy - Button[https://kimberly-su.github.io/Week10/button.html]
+* Matt & Angelique: [Buttons](https://machewtops.github.io/week10/)
 ##### Assignment:
 Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work [here]() by the start of class. 
 
