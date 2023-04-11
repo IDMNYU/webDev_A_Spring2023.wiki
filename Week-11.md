@@ -7,6 +7,7 @@
 * Ronnie: [Button](https://smg8249.github.io/Native-JavaScript-Button/)
 * Kimmy - [Button](https://kimberly-su.github.io/Week10/button.html)
 * Lana: [My button](https://lanadavydov.github.io/week10.html/inclassJS.html)
+* Daniel Zeng: [Button](https://silverlogics.github.io/DM2193/Week%2010/)
 ##### Assignment:
 Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work [here]() by the start of class. 
 
