@@ -9,7 +9,7 @@
 * Lana: [My button](https://lanadavydov.github.io/week10.html/inclassJS.html)
 * Daniel Zeng: [Button](https://silverlogics.github.io/DM2193/Week%2010/)
 * Sohini, Peter and Siya: [Button](https://Soh2606.github.io/Java%20Trials/Exp.html)
-* Rehma: (file:///C:/Users/rehma/OneDrive/Desktop/WebDevelopmentFolder/Rehma-6666.github.io/Button/Button.html)
+* Rehma:[Button]([Rehma-6666.github.io](https://github.com/Rehma-6666/Rehma-6666.github.io)/[Button](https://github.com/Rehma-6666/Rehma-6666.github.io/tree/main/Button)/Button.html)
 * Taisei [button](https://taikurachi.github.io/jspractice/index.html)
 
 ##### Assignment:
