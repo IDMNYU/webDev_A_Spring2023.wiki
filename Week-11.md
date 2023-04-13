@@ -23,6 +23,7 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 * Camillah: [The Medium is the Massage](https://camillah44.github.io/week10/themedium.html)
 * Rehma: [McLuhan] (file:///C:/Users/rehma/OneDrive/Desktop/WebDevelopmentFolder/Rehma-6666.github.io/[Mcluhan](file:///C:/Users/rehma/OneDrive/Desktop/WebDevelopmentFolder/Rehma-6666.github.io/Mcluhan.js/Mcluhan.html).js/Mcluhan.html)
 * Peter: [McLuhan Response](https://peteronuz.github.io/week11/week11.html)
+* Siya: [Response](https://siyasachdeva.github.io/Medium%20Response/index.html)
 
 
 
