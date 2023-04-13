@@ -34,5 +34,6 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 
 
 ##### Thursday April 13
-* discuss medium is the message response sites
+* intro to libraries 
+
 
