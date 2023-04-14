@@ -26,6 +26,7 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 * Peter: [McLuhan Response](https://peteronuz.github.io/week11/week11.html)
 * Siya: [Response](https://siyasachdeva.github.io/Medium%20Response/index.html)
 * Matt: [McLuhan](https://machewtops.github.io/week11/)
+* Lana: [McLuhan Response](https://lanadavydov.github.io/week11.html/mcluhan.html)
 * Angelique: [response](https://angeliquere.github.io/week11/)
 * Daniel Zeng: [Medium is the Mass age](https://silverlogics.github.io/DM2193/Week%2011/)
 * Devynne: [response](https://dcb9250.github.io/week11/Massage.html)
