@@ -30,6 +30,7 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 * Angelique: [response](https://angeliquere.github.io/week11/)
 * Daniel Zeng: [Medium is the Mass age](https://silverlogics.github.io/DM2193/Week%2011/)
 * Devynne: [response](https://dcb9250.github.io/week11/Massage.html)
+* Tong: [resonse](https://nicholasfu.github.io/week11/theMedium.html)
 
 
 
