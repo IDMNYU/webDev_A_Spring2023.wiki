@@ -32,7 +32,6 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 * Daniel Zeng: [Medium is the Mass age](https://silverlogics.github.io/DM2193/Week%2011/)
 * Devynne: [response](https://dcb9250.github.io/week11/Massage.html)
 * Lily: [The Medium is the Massage](https://lilyhsinhai.github.io/lilyhsinhai/themedium2.0/)
-* Zekai: [response](https://kevinch3n.github.io/Week%2011/)
 * Sohini: [response](https://Soh2606.github.io/McLuhan/page.html)
 
 
