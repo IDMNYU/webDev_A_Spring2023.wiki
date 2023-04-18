@@ -34,7 +34,7 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 * Tong: [resonse](https://nicholasfu.github.io/week11/theMedium.html)
 * Lily: [The Medium is the Massage](https://lilyhsinhai.github.io/lilyhsinhai/themedium2.0/)
 * Zekai: [response](https://kevinch3n.github.io/Week%2011/)
-* Sohini: [response](https://Soh2606.github.io/tree/main/McLuhan/page.html)
+* Sohini: [response](https://Soh2606.github.io/McLuhan/page.html)
 
 
 
