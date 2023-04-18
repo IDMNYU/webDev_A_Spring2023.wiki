@@ -35,6 +35,7 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 * Lily: [The Medium is the Massage](https://lilyhsinhai.github.io/lilyhsinhai/themedium2.0/)
 * Sohini: [response](https://Soh2606.github.io/McLuhan/page.html)
 * Augustin: [repsonse](https://augustinlanglet.github.io/09_js/index.html)
+* Tong: [response](https://nicholasfu.github.io/week11/theMedium.html)
 
 
 ##### Thursday April 13
