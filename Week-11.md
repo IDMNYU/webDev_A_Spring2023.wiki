@@ -24,7 +24,7 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 * Taisei: [response](https://taikurachi.github.io/week11)
 * Camillah: [The Medium is the Massage](https://camillah44.github.io/week10/themedium.html)
 * Rehma: [McLuhan](https://rehma-6666.github.io/Mcluhan/Mcluhan.html)
-* Rehma: [Mcluhan](https://rehma-6666.github.io/Mcluhan/almost.html) (response, link from main page leads to error page)
+* Rehma: [Mcluhan](https://rehma-6666.github.io/Mcluhan/almost.html) 
 * Peter: [McLuhan Response](https://peteronuz.github.io/week11/week11.html)
 * Siya: [Response](https://siyasachdeva.github.io/Medium%20Response/index.html)
 * Matt: [McLuhan](https://machewtops.github.io/week11/)
