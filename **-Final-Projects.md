@@ -1,5 +1,5 @@
 #### Final Projects:
-* Lily - 
+* Lily:
   * [proposal](https://lilyhsinhai.github.io/lilyhsinhai/finalproposal/slide1.html) 
   * [proof of concept 1] 
   * [proof of concept 2] 
