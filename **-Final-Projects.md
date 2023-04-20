@@ -8,7 +8,7 @@
 * Taisei - [proposal](https://docs.google.com/presentation/d/1dMkRwXPDKfLEg474amk57bDAxh7CWRwkkWrFBoIe8Ik/edit#slide=id.p)
 * Augustin - [documentation](https://augustinlanglet.github.io/10_final/documentation.html)
 * Peter - [Final Proposal](https://docs.google.com/presentation/d/1JMnatzlPcXIfNAwEfu5JbWNnvX5wHN1Qje0rABSbsmc/edit#slide=id.gdfd3e7d416_0_163)
-* Sohini - [So
+* Sohini - [Final Proposal](https://www.canva.com/design/DAFgpjMxID0/4YPsGl129gE6-5T9f-qSxg/edit?utm_content=DAFgpjMxID0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 * Angelique - [Proposal](https://docs.google.com/presentation/d/1x7_LzBuYInB0rTVYCB7G74QgU3enyzldu292AcGpOak/edit?usp=sharing)
 * Siya - [
 * Rehma -  [Proposal](https://docs.google.com/presentation/d/1QUfplhnUxHkSmGI7f32gW1IObme7MU4JwpaVBecN5t4/edit#slide=id.g230d2bed128_0_5)
