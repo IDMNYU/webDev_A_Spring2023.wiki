@@ -6,7 +6,7 @@
 * Tong - 
 * Camillah - 
 * Taisei - [m
-* Augustin - [mai
+* Augustin - [documentation](https://augustinlanglet.github.io/10_final/documentation.html)
 * Peter - [Final Proposal](https://docs.google.com/presentation/d/1JMnatzlPcXIfNAwEfu5JbWNnvX5wHN1Qje0rABSbsmc/edit#slide=id.gdfd3e7d416_0_163)
 * Sohini - [So
 * Angelique - [Proposal](https://docs.google.com/presentation/d/1x7_LzBuYInB0rTVYCB7G74QgU3enyzldu292AcGpOak/edit?usp=sharing)
