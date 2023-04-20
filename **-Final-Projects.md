@@ -1,5 +1,5 @@
 #### Final Projects:
-* Lily - [proposal] [proof of concept 1] [proof of concept 2] [documentation] [final site]
+* Lily - [proposal](https://lilyhsinhai.github.io/lilyhsinhai/finalproposal/slide1.html) [proof of concept 1] [proof of concept 2] [documentation] [final site]
 * Devynne - [De
 * Zekai - 
 * Lana - [
