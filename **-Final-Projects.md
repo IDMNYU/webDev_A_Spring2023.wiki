@@ -5,7 +5,7 @@
 * Lana - [final proposal :)](https://docs.google.com/presentation/d/1jS8GZ-2jNwSmoPq_SOAnCrAFvGqwG3VKvheNK96XjtA/edit#slide=id.p)
 * Tong - 
 * Camillah - 
-* Taisei - [m
+* Taisei - [proposal](https://docs.google.com/presentation/d/1dMkRwXPDKfLEg474amk57bDAxh7CWRwkkWrFBoIe8Ik/edit#slide=id.p)
 * Augustin - [documentation](https://augustinlanglet.github.io/10_final/documentation.html)
 * Peter - [Final Proposal](https://docs.google.com/presentation/d/1JMnatzlPcXIfNAwEfu5JbWNnvX5wHN1Qje0rABSbsmc/edit#slide=id.gdfd3e7d416_0_163)
 * Sohini - [So
