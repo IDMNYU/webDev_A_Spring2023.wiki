@@ -2,7 +2,7 @@
 * Lily - [proposal](https://lilyhsinhai.github.io/lilyhsinhai/finalproposal/slide1.html) [proof of concept 1] [proof of concept 2] [documentation] [final site]
 * Devynne - [De
 * Zekai - 
-* Lana - [
+* Lana - [final proposal :)](https://docs.google.com/presentation/d/1jS8GZ-2jNwSmoPq_SOAnCrAFvGqwG3VKvheNK96XjtA/edit#slide=id.p)
 * Tong - 
 * Camillah - 
 * Taisei - [m
