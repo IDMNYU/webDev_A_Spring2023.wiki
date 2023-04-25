@@ -9,7 +9,7 @@
 * Zekai - [final proposal](https://docs.google.com/presentation/d/1PmrBNPDv4KWQn6FjOzRwQlzLBk2EX1HJ/edit?usp=share_link&ouid=117713560844188042950&rtpof=true&sd=true)
 * Lana:
   * [proposal](https://docs.google.com/presentation/d/1jS8GZ-2jNwSmoPq_SOAnCrAFvGqwG3VKvheNK96XjtA/edit#slide=id.p)
-  * [proof of concept 1] 
+  * [proof of concept 1](https://lanadavydov.github.io/final.html/proof1.html)
 * Tong - [proposal](https://nicholasfu.github.io/week12/fppp.html)
 * Camillah: 
   * [Proposal](https://camillah44.github.io/final-project/documentation/proposal.html)
