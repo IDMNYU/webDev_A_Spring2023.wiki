@@ -27,10 +27,6 @@
 * Matt: 
   * [proposal](https://docs.google.com/presentation/d/1WnJH1NLF5gulLeECBhyFATLrSDmQ4J9o5MMnMbRsOXY/edit?usp=sharing)
   * [proof of concept 1](https://machewtops.github.io/final/concept1/) 
-  * [proof of concept 2] 
-  * [documentation] 
-  * [final site]
-
 * Daniel - [Proposal](https://docs.google.com/presentation/d/1U9D3ceDb-JJUsUeFRyoBjCJt_wQZoGIS-ZwovVFsw3A/edit?usp=sharing) [Proof of Concept] [Docs] [Final Site]
 * Simran - [proposal](https://docs.google.com/presentation/d/15SKB78GLhA5xO6NYYraK4jn1cVN_AbErI3i2gSU3JI0/edit?usp=sharing)
 
