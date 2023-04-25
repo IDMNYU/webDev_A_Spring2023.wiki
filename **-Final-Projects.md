@@ -12,6 +12,7 @@
 * Camillah: 
   * [Proposal](https://camillah44.github.io/final-project/documentation/proposal.html)
   * [Documentation](https://camillah44.github.io/final-project/documentation/documentation.html)
+  * [Proof of Concept 1](https://camillah44.github.io/final-project/progress/day1.html)
 * Taisei - [proposal](https://docs.google.com/presentation/d/1dMkRwXPDKfLEg474amk57bDAxh7CWRwkkWrFBoIe8Ik/edit#slide=id.p)
 * Augustin - [documentation](https://augustinlanglet.github.io/10_final/documentation.html)
 * Peter - [Final Proposal](https://docs.google.com/presentation/d/1JMnatzlPcXIfNAwEfu5JbWNnvX5wHN1Qje0rABSbsmc/edit#slide=id.gdfd3e7d416_0_163)
