@@ -21,7 +21,7 @@
 * [Proof of concept 1](https://peteronuz.github.io/FinalProject/final.html)
 * Sohini - [Final Proposal](https://www.canva.com/design/DAFgpjMxID0/4YPsGl129gE6-5T9f-qSxg/edit?utm_content=DAFgpjMxID0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 * Angelique - [Proposal](https://docs.google.com/presentation/d/1x7_LzBuYInB0rTVYCB7G74QgU3enyzldu292AcGpOak/edit?usp=sharing)
-[concept] (https://angeliquere.github.io/concept/)
+  * [CONCEPT](https://angeliquere.github.io/concept/)
 * Siya - [Proposal](https://www.canva.com/design/DAFhFD-6sO0/TG0mKAUoIgBlfKBWEifJJg/edit?utm_content=DAFhFD-6sO0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 * Rehma -  [Proposal](https://docs.google.com/presentation/d/1QUfplhnUxHkSmGI7f32gW1IObme7MU4JwpaVBecN5t4/edit#slide=id.g230d2bed128_0_5)
 * Kimmy - [Proposal](https://docs.google.com/presentation/d/1-2_SvxH6e1LYUwAQWTKdFi-NAKXQA5VM2C9u953wrQA/edit#slide=id.g54dda1946d_6_257)
