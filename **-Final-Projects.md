@@ -7,7 +7,8 @@
   * [final site]
 * Devynne - [proposal](https://docs.google.com/presentation/d/1FLn4MfpzhNbj0w1yRdvP1d7405CoTHv82bXEEeROOyk/edit?usp=sharing)
 * Zekai - [final proposal](https://docs.google.com/presentation/d/1PmrBNPDv4KWQn6FjOzRwQlzLBk2EX1HJ/edit?usp=share_link&ouid=117713560844188042950&rtpof=true&sd=true)
-* Lana - [final proposal :)](https://docs.google.com/presentation/d/1jS8GZ-2jNwSmoPq_SOAnCrAFvGqwG3VKvheNK96XjtA/edit#slide=id.p)
+* Lana:
+  * [proposal](https://docs.google.com/presentation/d/1jS8GZ-2jNwSmoPq_SOAnCrAFvGqwG3VKvheNK96XjtA/edit#slide=id.p)
   * [proof of concept 1] 
 * Tong - [proposal](https://nicholasfu.github.io/week12/fppp.html)
 * Camillah: 
