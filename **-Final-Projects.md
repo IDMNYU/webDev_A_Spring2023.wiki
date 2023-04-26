@@ -1,9 +1,9 @@
 #### Final Projects:
 * Lily:
   * [proposal](https://lilyhsinhai.github.io/lilyhsinhai/finalproposal/slide1.html) 
-  * [proof of concept 1] 
-  * [proof of concept 2] 
-  * [documentation] 
+  * [proof of concept 1](https://lilyhsinhai.github.io/lilyhsinhai/concept1)
+  * [proof of concept 2]
+  * [documentation]
   * [final site]
 * Devynne - [proposal](https://docs.google.com/presentation/d/1FLn4MfpzhNbj0w1yRdvP1d7405CoTHv82bXEEeROOyk/edit?usp=sharing)
 * Zekai - [final proposal](https://docs.google.com/presentation/d/1PmrBNPDv4KWQn6FjOzRwQlzLBk2EX1HJ/edit?usp=share_link&ouid=117713560844188042950&rtpof=true&sd=true)
