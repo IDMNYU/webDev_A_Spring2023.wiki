@@ -10,7 +10,7 @@
 * Lana:
   * [proposal](https://docs.google.com/presentation/d/1jS8GZ-2jNwSmoPq_SOAnCrAFvGqwG3VKvheNK96XjtA/edit#slide=id.p)
   * [proof of concept 1](https://lanadavydov.github.io/final.html/landing.html)
-  * [proof of concept 2](https://lanadavydov.github.io/final.html/landing.html)
+  * [proof of concept 2](https://lanadavydov.github.io/final.html/landing2.html)
   * [documentation](https://docs.google.com/document/d/1WCGMVJKHg3QC8C1k4vXBdazONHA9CMHrA3jsBoEe31E/edit)
 * Tong - [proposal](https://nicholasfu.github.io/week12/fppp.html)
 * Camillah: 
