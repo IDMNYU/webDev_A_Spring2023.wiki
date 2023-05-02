@@ -6,7 +6,7 @@
 * Devynne - [proposal](https://docs.google.com/presentation/d/1FLn4MfpzhNbj0w1yRdvP1d7405CoTHv82bXEEeROOyk/edit?usp=sharing)
 * Zekai -  * [proposal](https://docs.google.com/presentation/d/1PmrBNPDv4KWQn6FjOzRwQlzLBk2EX1HJ/edit#slide=id.p1)
   * [documentation](https://docs.google.com/presentation/d/1QCaL5Qkok19xSLBhAKDiKYgMgTKYnNJ_MATGTO290p8/edit#slide=id.g23cc19defc3_0_48)
-  * [final project]([https://kevinch3n.github.io/Week 12/](https://kevinch3n.github.io/Week%2012/))
+  * [final project](https://kevinch3n.github.io/Week%2012/)
 * Lana:
   * [proposal](https://docs.google.com/presentation/d/1jS8GZ-2jNwSmoPq_SOAnCrAFvGqwG3VKvheNK96XjtA/edit#slide=id.p)
   * [proof of concept 1](https://lanadavydov.github.io/final.html/landing.html)
