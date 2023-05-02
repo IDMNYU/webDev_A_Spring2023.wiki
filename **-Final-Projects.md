@@ -16,7 +16,7 @@
   * [proposal](https://www.canva.com/design/DAFhFD-6sO0/TG0mKAUoIgBlfKBWEifJJg/edit?utm_content=DAFhFD-6sO0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
   * [proof of concept 1](https://siyasachdeva.github.io/Final%20Version%201/index.html)
   * [final](https://siyasachdeva.github.io/web_dev_final/index.html)
-  * [documentation](https://docs.google.com/document/d/1WCGMVJKHg3QC8C1k4vXBdazONHA9CMHrA3jsBoEe31E/edit)
+  * [documentation](https://www.canva.com/design/DAFhwoxWMbc/Yy1z-k3bHu1C0KObtJ7dRw/edit?utm_content=DAFhwoxWMbc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 * Tong - [proposal](https://nicholasfu.github.io/week12/fppp.html)
 * Camillah: 
   * [Proposal](https://camillah44.github.io/final-project/documentation/proposal.html)
