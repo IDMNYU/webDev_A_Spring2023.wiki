@@ -41,7 +41,7 @@
   * [CONCEPT 2](https://angeliquere.github.io/usertesting/)
   * [documentation](https://docs.google.com/presentation/d/1TXPh6CSzmF2jVCU4karXZSlFeOZErSBTDdM-Ss6LLKA/edit?usp=sharing)
   * [FINAL](https://angeliquere.github.io/final/)
-* Rehma -  [Proposal](https://docs.google.com/presentation/d/1QUfplhnUxHkSmGI7f32gW1IObme7MU4JwpaVBecN5t4/edit#slide=id.g230d2bed128_0_5)
+* Rehma - [Proposal](https://docs.google.com/presentation/d/1QUfplhnUxHkSmGI7f32gW1IObme7MU4JwpaVBecN5t4/edit#slide=id.g230d2bed128_0_5)
 *[finalsite](file:///C:/Users/rehma/OneDrive/Desktop/WebDevelopmentFolder/Rehma-6666.github.io/FinalProject/carrot.html)
 * Kimmy - [Proposal](https://docs.google.com/presentation/d/1-2_SvxH6e1LYUwAQWTKdFi-NAKXQA5VM2C9u953wrQA/edit#slide=id.g54dda1946d_6_257) [Proof of Concept 1](https://kimberly-su.github.io/FinalProject/mainpage.html)
 * Matt: 
