@@ -18,7 +18,10 @@
   * [Documentation](https://camillah44.github.io/final-project/documentation/documentation.html)
   * [Proof of Concept 1](https://camillah44.github.io/final-project/progress/day1.html)
   * [Final Site](https://camillah44.github.io/final-project/progress/day5.html)
-* Taisei - [proposal](https://docs.google.com/presentation/d/1dMkRwXPDKfLEg474amk57bDAxh7CWRwkkWrFBoIe8Ik/edit#slide=id.p)
+* Taisei:
+  * [proposal](https://docs.google.com/presentation/d/1dMkRwXPDKfLEg474amk57bDAxh7CWRwkkWrFBoIe8Ik/edit#slide=id.p)
+  * [documentation](https://docs.google.com/presentation/d/13xXtgalALI144vSlYTeG14JxN01gMX4M81c8toFzdE4/edit#slide=id.p)
+  * [final site](https://taikurachi.github.io/final/index.html)
 * Augustin - [documentation](https://augustinlanglet.github.io/10_final/documentation.html)
 * Peter - [Final Proposal + Proof of Concept 1](https://docs.google.com/presentation/d/1JMnatzlPcXIfNAwEfu5JbWNnvX5wHN1Qje0rABSbsmc/edit#slide=id.gdfd3e7d416_0_163)
   * [Proof of concept 2](https://peteronuz.github.io/FinalProject/final.html)
