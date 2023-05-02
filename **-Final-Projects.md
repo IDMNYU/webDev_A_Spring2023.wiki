@@ -31,7 +31,7 @@
   * [proof of concept 1](https://machewtops.github.io/final/concept1/) 
   * [proof of concept 2](https://machewtops.github.io/final/concept2/) 
 * Daniel - [Proposal](https://docs.google.com/presentation/d/1U9D3ceDb-JJUsUeFRyoBjCJt_wQZoGIS-ZwovVFsw3A/edit?usp=sharing) [Proof of Concept](https://silverlogics.github.io/DM2193/Final%20Project/Proof%20of%20Concept/) [Peer Review](https://silverlogics.github.io/DM2193/Final%20Project/Proof%20of%20Concept%206/) [Docs] [Final Site]
-* Ronnie -
+* Ronnie:
   * [Proposal/ Documentation](https://docs.google.com/presentation/d/15SKB78GLhA5xO6NYYraK4jn1cVN_AbErI3i2gSU3JI0/edit?usp=sharing)
   * [Proof of Concept](https://smg8249.github.io/Assignment%20links/Proof%20of%20Concept/index.html)
   * [Final](https://smg8249.github.io/Assignment%20links/Final/index.html)
