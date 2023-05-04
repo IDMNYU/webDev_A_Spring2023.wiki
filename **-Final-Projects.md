@@ -44,6 +44,7 @@
   * [FINAL](https://angeliquere.github.io/final/)
 * Rehma - [Proposal](https://docs.google.com/presentation/d/1QUfplhnUxHkSmGI7f32gW1IObme7MU4JwpaVBecN5t4/edit#slide=id.g230d2bed128_0_5)
 * Kimmy - [Proposal](https://docs.google.com/presentation/d/1-2_SvxH6e1LYUwAQWTKdFi-NAKXQA5VM2C9u953wrQA/edit#slide=id.g54dda1946d_6_257) [Proof of Concept 1](https://kimberly-su.github.io/FinalProject/mainpage.html)
+[Final Project](https://kimberly-su.github.io/FinalProject/Final/garden.html)
 * Matt: 
   * [proposal](https://docs.google.com/presentation/d/1WnJH1NLF5gulLeECBhyFATLrSDmQ4J9o5MMnMbRsOXY/edit?usp=sharing)
   * [proof of concept 1](https://machewtops.github.io/final/concept1/) 
