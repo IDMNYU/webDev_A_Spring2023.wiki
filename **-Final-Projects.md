@@ -31,6 +31,7 @@
   * [documentation](https://docs.google.com/presentation/d/13xXtgalALI144vSlYTeG14JxN01gMX4M81c8toFzdE4/edit#slide=id.p)
   * [final site](https://taikurachi.github.io/final/index.html)
 * Augustin - [documentation](https://augustinlanglet.github.io/10_final/pages/documentation.html)
+* [site](https://augustinlanglet.github.io/10_final/pages/index.html)
 * Peter - [Final Proposal + Proof of Concept 1](https://docs.google.com/presentation/d/1JMnatzlPcXIfNAwEfu5JbWNnvX5wHN1Qje0rABSbsmc/edit#slide=id.gdfd3e7d416_0_163)
   * [Proof of concept 2](https://peteronuz.github.io/FinalProject/final.html)
   * [Documentation](https://docs.google.com/presentation/d/1YznN_8I-9aBeYirDctONJOLl4nPzbXteJAsmZ6qN2Hk/edit#slide=id.g23cddaebfb8_0_7)
