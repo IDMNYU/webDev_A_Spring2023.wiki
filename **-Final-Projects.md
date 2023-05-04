@@ -4,8 +4,9 @@
   * [proof of concept 1](https://lilyhsinhai.github.io/lilyhsinhai/concept1)
   * [documentation](https://docs.google.com/presentation/d/1VDjpy7NH1kiZS9D5TLGNH1IT0Q6hK1AwarTtFKemWTY/edit?usp=sharing)
   * [final site](https://lilyhsinhai.github.io/lilyhsinhai/final/)
-* Devynne - *[proposal](https://docs.google.com/presentation/d/1FLn4MfpzhNbj0w1yRdvP1d7405CoTHv82bXEEeROOyk/edit?usp=sharing)
-*[documentation](https://docs.google.com/presentation/d/1BhmpimIKY6j_oq_gu6GlHWqwSpm9BfE_fCivoSLtJXU/edit?usp=sharing)
+* Devynne - 
+* [proposal](https://docs.google.com/presentation/d/1FLn4MfpzhNbj0w1yRdvP1d7405CoTHv82bXEEeROOyk/edit?usp=sharing)
+* [documentation](https://docs.google.com/presentation/d/1BhmpimIKY6j_oq_gu6GlHWqwSpm9BfE_fCivoSLtJXU/edit?usp=sharing)
 
 * Zekai -  * [proposal](https://docs.google.com/presentation/d/1PmrBNPDv4KWQn6FjOzRwQlzLBk2EX1HJ/edit#slide=id.p1)
   * [documentation](https://docs.google.com/presentation/d/1QCaL5Qkok19xSLBhAKDiKYgMgTKYnNJ_MATGTO290p8/edit#slide=id.g23cc19defc3_0_48)
