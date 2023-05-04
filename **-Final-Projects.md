@@ -2,6 +2,7 @@
 * Lily:
   * [proposal](https://lilyhsinhai.github.io/lilyhsinhai/finalproposal/slide1.html) 
   * [proof of concept 1](https://lilyhsinhai.github.io/lilyhsinhai/concept1)
+  * [documentation](https://docs.google.com/presentation/d/1VDjpy7NH1kiZS9D5TLGNH1IT0Q6hK1AwarTtFKemWTY/edit?usp=sharing)
   * [final site](https://lilyhsinhai.github.io/lilyhsinhai/final/)
 * Devynne - [proposal](https://docs.google.com/presentation/d/1FLn4MfpzhNbj0w1yRdvP1d7405CoTHv82bXEEeROOyk/edit?usp=sharing)
 * Zekai -  * [proposal](https://docs.google.com/presentation/d/1PmrBNPDv4KWQn6FjOzRwQlzLBk2EX1HJ/edit#slide=id.p1)
