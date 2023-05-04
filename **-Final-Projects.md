@@ -35,8 +35,8 @@
   * [Proof of concept 2](https://peteronuz.github.io/FinalProject/final.html)
   * [Documentation](https://docs.google.com/presentation/d/1YznN_8I-9aBeYirDctONJOLl4nPzbXteJAsmZ6qN2Hk/edit#slide=id.g23cddaebfb8_0_7)
   * [Final Site](https://peteronuz.github.io/ZodiacFinalProject/zodiacHOME.html)
-* Sohini - [Final Proposal](https://www.canva.com/design/DAFgpjMxID0/4YPsGl129gE6-5T9f-qSxg/edit?utm_content=DAFgpjMxID0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)<br>
-[Final Site](https://soh2606.github.io/FinalProject/Landingpage.html)
+* Sohini - *[Final Proposal+Proof+Documentation](https://www.canva.com/design/DAFgpjMxID0/4YPsGl129gE6-5T9f-qSxg/edit?utm_content=DAFgpjMxID0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)<br>
+   *[Final Site](https://soh2606.github.io/FinalProject/Landingpage.html)
 * Angelique - [Proposal](https://docs.google.com/presentation/d/1x7_LzBuYInB0rTVYCB7G74QgU3enyzldu292AcGpOak/edit?usp=sharing)
   * [CONCEPT](https://angeliquere.github.io/concept/)
   * [CONCEPT 2](https://angeliquere.github.io/usertesting/)
