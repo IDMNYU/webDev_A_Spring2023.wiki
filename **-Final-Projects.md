@@ -1,7 +1,7 @@
 #### Final Projects:
 * Lily:
-  * [proposal](https://lilyhsinhai.github.io/lilyhsinhai/finalproposal/slide1.html) 
-  * [proof of concept 1](https://lilyhsinhai.github.io/lilyhsinhai/concept1)
+  * [proposal + proof of concept 1](https://lilyhsinhai.github.io/lilyhsinhai/finalproposal/slide1.html) 
+  * [proof of concept 2](https://lilyhsinhai.github.io/lilyhsinhai/concept1)
   * [documentation](https://docs.google.com/presentation/d/1VDjpy7NH1kiZS9D5TLGNH1IT0Q6hK1AwarTtFKemWTY/edit?usp=sharing)
   * [final site](https://lilyhsinhai.github.io/lilyhsinhai/final/)
 * Devynne - 
