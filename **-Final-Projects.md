@@ -7,7 +7,7 @@
 * Devynne - 
 * [proposal](https://docs.google.com/presentation/d/1FLn4MfpzhNbj0w1yRdvP1d7405CoTHv82bXEEeROOyk/edit?usp=sharing)
 * [documentation](https://docs.google.com/presentation/d/1BhmpimIKY6j_oq_gu6GlHWqwSpm9BfE_fCivoSLtJXU/edit?usp=sharing)
-* [final] ([dcb9250.github.io](https://github.com/Dcb9250/dcb9250.github.io/tree/main)/[Final](https://github.com/Dcb9250/dcb9250.github.io/tree/main/Final)
+* [final]([dcb9250.github.io](https://github.com/Dcb9250/dcb9250.github.io/tree/main)/[Final](https://github.com/Dcb9250/dcb9250.github.io/tree/main/Final)
 /mainPage.html)
 
 * Zekai -  * [proposal](https://docs.google.com/presentation/d/1PmrBNPDv4KWQn6FjOzRwQlzLBk2EX1HJ/edit#slide=id.p1)
