@@ -59,7 +59,8 @@
   * [proof of concept 2](https://machewtops.github.io/final/concept2/) 
   * [documentation](https://machewtops.github.io/final/documentation/)
   * [final](https://machewtops.github.io/final/)
-* Daniel - [Proposal](https://docs.google.com/presentation/d/1U9D3ceDb-JJUsUeFRyoBjCJt_wQZoGIS-ZwovVFsw3A/edit?usp=sharing) [Proof of Concept](https://silverlogics.github.io/DM2193/Final%20Project/Proof%20of%20Concept/) [Peer Review](https://silverlogics.github.io/DM2193/Final%20Project/Proof%20of%20Concept%206/) [Docs](https://docs.google.com/presentation/d/1yXzOeEiieA8_S3Bl2ux45lxHREeJg__bh5yGKRfFPHw/edit?usp=sharing) [Final Site]
+* Daniel - [Proposal](https://docs.google.com/presentation/d/1U9D3ceDb-JJUsUeFRyoBjCJt_wQZoGIS-ZwovVFsw3A/edit?usp=sharing) [Proof of Concept](https://silverlogics.github.io/DM2193/Final%20Project/Proof%20of%20Concept/) [Peer Review](https://silverlogics.github.io/DM2193/Final%20Project/Proof%20of%20Concept%206/) [Docs](https://docs.google.com/presentation/d/1yXzOeEiieA8_S3Bl2ux45lxHREeJg__bh5yGKRfFPHw/edit?usp=sharing) 
+[Final Site](https://silverlogics.github.io/DM2193/Final%20Project/)
 * Ronnie:
   * [Proposal/ Documentation](https://docs.google.com/presentation/d/15SKB78GLhA5xO6NYYraK4jn1cVN_AbErI3i2gSU3JI0/edit?usp=sharing)
   * [Proof of Concept](https://smg8249.github.io/Assignment%20links/Proof%20of%20Concept/index.html)
