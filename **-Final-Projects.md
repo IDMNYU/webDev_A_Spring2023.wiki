@@ -50,7 +50,9 @@
 * Rehma - [Proposal](https://docs.google.com/presentation/d/1QUfplhnUxHkSmGI7f32gW1IObme7MU4JwpaVBecN5t4/edit#slide=id.g230d2bed128_0_5)
 [Documentation and Proof of Concept](https://docs.google.com/presentation/d/1ei_pNXoq-egSYiXsqtQBpwHk0J0ngg0U4Zc94pxQ8ro/edit#slide=id.g23e5e90e3aa_0_37)
 [Final Site](https://rehma-6666.github.io/FinalProject/2rabbitfirstpage.html)
-* Kimmy - [Proposal](https://docs.google.com/presentation/d/1-2_SvxH6e1LYUwAQWTKdFi-NAKXQA5VM2C9u953wrQA/edit#slide=id.g54dda1946d_6_257) [Proof of Concept 1](https://kimberly-su.github.io/FinalProject/mainpage.html) [Final Project](https://kimberly-su.github.io/FinalProject/Final/garden.html)
+* Kimmy - [Proposal](https://docs.google.com/presentation/d/1-2_SvxH6e1LYUwAQWTKdFi-NAKXQA5VM2C9u953wrQA/edit#slide=id.g54dda1946d_6_257) [Proof of Concept 1](https://kimberly-su.github.io/FinalProject/mainpage.html) 
+[Documentation](https://docs.google.com/presentation/d/1-2_SvxH6e1LYUwAQWTKdFi-NAKXQA5VM2C9u953wrQA/edit#slide=id.g24134b64832_1_56)
+[Final Project](https://kimberly-su.github.io/FinalProject/Final/garden.html)
 * Matt: 
   * [proposal](https://docs.google.com/presentation/d/1WnJH1NLF5gulLeECBhyFATLrSDmQ4J9o5MMnMbRsOXY/edit?usp=sharing)
   * [proof of concept 1](https://machewtops.github.io/final/concept1/) 
