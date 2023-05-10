@@ -17,7 +17,7 @@
   * [proof of concept 1](https://lanadavydov.github.io/final.html/landing.html)
   * [proof of concept 2](https://lanadavydov.github.io/final.html/landing2.html)
   * [documentation](https://docs.google.com/document/d/1WCGMVJKHg3QC8C1k4vXBdazONHA9CMHrA3jsBoEe31E/edit)
-  * [final](https://lanadavydov.github.io/finalproject.html/landingpage.html)
+  * [final project](https://lanadavydov.github.io/finalproject.html/landingpage.html)
 * Siya:
   * [proposal](https://www.canva.com/design/DAFhFD-6sO0/TG0mKAUoIgBlfKBWEifJJg/edit?utm_content=DAFhFD-6sO0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
   * [proof of concept 1](https://siyasachdeva.github.io/Final%20Version%201/index.html)
