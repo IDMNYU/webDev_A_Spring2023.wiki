@@ -11,7 +11,7 @@
 * Peter - [Peter's Site](https://peteronuz.github.io/LandingPage/landingindex.html)
 * Sohini - [Sohini's Site](https://Soh2606.github.io/landing%20page%20folder/landingPage.html)
 * Angelique / angeliquere - [angelique's site](http://angeliquere.github.io)
-* Siya - [siya's homepage](https://siyasachdeva.github.io/homepage/style.html)
+* Siya - [siya's homepage](https://siyasachdeva.github.io/homepage_final_version/style.html)
 * Rehma - [rehma's world](https://rehma-6666.github.io/)
 * Kimmy - [Kimmy's Landing Page](https://kimberly-su.github.io/landingpage.html)
 * Matt - [matt's site](https://machewtops.github.io/)
