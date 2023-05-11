@@ -37,6 +37,7 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 * Augustin: [repsonse](https://augustinlanglet.github.io/09_js/index.html)
 * Tong: [response](https://nicholasfu.github.io/week11/theMedium.html)
 * Zekai: [response](https://kevinch3n.github.io/Week%2011/)
+* Kimmy: [McLuhan Response](https://kimberly-su.github.io/Week11/mcluhan.html)
 ##### Thursday April 13
 * intro to libraries 
 
